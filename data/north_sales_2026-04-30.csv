@@ -1,0 +1,30 @@
+OrderID,OrderDate,StoreID,SalesRep,ProductCategory,ProductName,Quantity,UnitPrice,Revenue,CustomerType
+N-2026-04-30-0001,04/30/2026,N-002,Priya Patel,Other,Tote Bag,1,22.99,22.99,Returning
+N-2026-04-30-0002,04/30/2026,N-003,Marcus Johnson,Electronics,Bluetooth Speaker,1,79.99,79.99,Returning
+N-2026-04-30-0003,04/30/2026,N-003,Priya Patel,Other,Tote Bag,1,22.99,22.99,Returning
+N-2026-04-30-0004,04/30/2026,N-002,Sophie Chen,Other,Scented Candle,2,16.99,33.98,Returning
+N-2026-04-30-0005,04/30/2026,N-001,Priya Patel,Apparel,Running Shoes,4,89.99,359.96,Returning
+N-2026-04-30-0006,04/30/2026,N-001,Aiden Walker,Other,Notebook Set,1,9.99,9.99,Returning
+N-2026-04-30-0007,04/30/2026,N-003,Sophie Chen,Electronics,Smart Watch,1,199.99,199.99,New
+N-2026-04-30-0008,04/30/2026,N-001,Marcus Johnson,Electronics,Bluetooth Speaker,1,79.99,79.99,Returning
+N-2026-04-30-0009,04/30/2026,N-002,Aiden Walker,Grocery,Organic Coffee 1lb,1,14.99,14.99,New
+N-2026-04-30-0010,04/30/2026,N-001,Marcus Johnson,Apparel,Wool Sweater,2,69.99,139.98,New
+N-2026-04-30-0011,04/30/2026,N-003,Priya Patel,Electronics,HDMI Cable,1,14.99,14.99,Returning
+N-2026-04-30-0012,04/30/2026,N-002,Marcus Johnson,Electronics,Bluetooth Speaker,1,79.99,79.99,Returning
+N-2026-04-30-0013,04/30/2026,N-003,Sophie Chen,Home Goods,Ceramic Mug Set,2,34.99,69.98,New
+N-2026-04-30-0014,04/30/2026,N-003,Sophie Chen,Grocery,Olive Oil 500ml,1,18.99,18.99,Returning
+N-2026-04-30-0015,04/30/2026,N-001,Sophie Chen,Grocery,Pasta Sampler,2,12.99,25.98,Returning
+N-2026-04-30-0016,04/30/2026,N-003,Aiden Walker,Electronics,Wireless Earbuds,1,49.99,49.99,Returning
+N-2026-04-30-0017,04/30/2026,N-001,Aiden Walker,Home Goods,Picture Frame,1,19.99,19.99,Returning
+N-2026-04-30-0018,04/30/2026,N-003,Priya Patel,Apparel,Wool Sweater,1,69.99,69.99,New
+N-2026-04-30-0019,04/30/2026,N-003,Aiden Walker,Electronics,HDMI Cable,1,14.99,14.99,Returning
+N-2026-04-30-0020,04/30/2026,N-002,Priya Patel,Home Goods,Ceramic Mug Set,2,34.99,69.98,Returning
+N-2026-04-30-0021,04/30/2026,N-001,Priya Patel,Electronics,Smart Watch,2,199.99,399.98,New
+N-2026-04-30-0022,04/30/2026,N-003,Aiden Walker,Electronics,HDMI Cable,4,14.99,59.96,New
+N-2026-04-30-0023,04/30/2026,N-001,Aiden Walker,Apparel,Wool Sweater,1,69.99,69.99,Returning
+N-2026-04-30-0024,04/30/2026,N-001,Priya Patel,Apparel,Baseball Cap,3,24.99,74.97,Returning
+N-2026-04-30-0025,04/30/2026,N-003,Sophie Chen,Electronics,USB-C Charger,2,24.99,49.98,New
+N-2026-04-30-0026,04/30/2026,N-002,Sophie Chen,Grocery,Pasta Sampler,4,12.99,51.96,Returning
+N-2026-04-30-0027,04/30/2026,N-001,Priya Patel,Electronics,HDMI Cable,4,14.99,59.96,Returning
+N-2026-04-30-0028,04/30/2026,N-003,Aiden Walker,Grocery,Organic Coffee 1lb,2,14.99,29.98,Returning
+N-2026-04-30-0029,04/30/2026,N-001,Marcus Johnson,Home Goods,Ceramic Mug Set,2,34.99,69.98,New

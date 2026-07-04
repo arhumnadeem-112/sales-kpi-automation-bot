@@ -1,0 +1,32 @@
+OrderID,OrderDate,StoreID,SalesRep,ProductCategory,ProductName,Quantity,UnitPrice,Revenue,CustomerType
+S-2026-04-30-0001,2026-04-30,S-002,Carla Rodriguez,Apparel,Running Shoes,3,89.99,269.97,New
+S-2026-04-30-0002,2026-04-30,S-003,  Carla Rodriguez ,Electronics,Bluetooth Speaker,2,79.99,159.98,new
+S-2026-04-30-0003,2026-04-30,S-002,Carla Rodriguez,Electronics,Bluetooth Speaker,1,79.99,79.99,Returning
+S-2026-04-30-0004,2026-04-30,S-004,Carla Rodriguez,Home Goods,Ceramic Mug Set,4,34.99,139.96,Returning
+S-2026-04-30-0005,2026-04-30,S-001,Devon Brown,Electronics,HDMI Cable,1,14.99,14.99,Returning
+S-2026-04-30-0006,2026-04-30,S-002,Carla Rodriguez,Apparel,Denim Jeans,2,59.99,119.98,New
+S-2026-04-30-0007,2026-04-30,S-002,Carla Rodriguez,Grocery,Dark Chocolate Bar,1,4.99,4.99,Returning
+S-2026-04-30-0008,2026-04-30,S-001,Devon Brown,Electronics,Wireless Earbuds,1,49.99,49.99,Returning
+S-2026-04-30-0009,2026-04-30,S-004,Devon Brown,Grocery,Organic Coffee 1lb,1,14.99,14.99,Returning
+S-2026-04-30-0010,2026-04-30,S-002,Devon Brown,Home Goods,Picture Frame,2,19.99,39.98,Returning
+S-2026-04-30-0011,2026-04-30,S-002,Carla Rodriguez,Electronics,HDMI Cable,1,14.99,14.99,Returning
+S-2026-04-30-0012,2026-04-30,S-003,Carla Rodriguez,Home Goods,Knit Blanket,2,54.99,109.98,Returning
+S-2026-04-30-0013,2026-04-30,S-001,Jamal Foster,Electronics,Smart Watch,1,199.99,199.99,New
+S-2026-04-30-0014,2026-04-30,S-003,Devon Brown,Home Goods,Ceramic Mug Set,4,34.99,139.97,Returning
+S-2026-04-30-0015,2026-04-30,S-002,Hannah Kim,Electronics,Smart Watch,1,199.99,199.99,New
+S-2026-04-30-0016,2026-04-30,S-001,Carla Rodriguez,Other,Scented Candle,2,16.99,33.98,Returning
+S-2026-04-30-0017,2026-04-30,S-003,Devon Brown,Grocery,Pasta Sampler,2,12.99,25.99,Returning
+S-2026-04-30-0018,2026-04-30,S-001,Devon Brown,Home Goods,Picture Frame,1,19.99,19.99,new
+S-2026-04-30-0019,2026-04-30,S-003,Hannah Kim,Other,Notebook Set,1,9.99,9.99,New
+S-2026-04-30-0020,2026-04-30,S-002,Carla Rodriguez,Apparel,Wool Sweater,1,69.99,69.99,Returning
+S-2026-04-30-0021,2026-04-30,S-001,Devon Brown,Electronics,Wireless Earbuds,3,49.99,149.97,Returning
+S-2026-04-30-0022,2026-04-30,S-002,Jamal Foster,Other,Notebook Set,1,9.99,9.99,Returning
+S-2026-04-30-0023,2026-04-30,S-001,Jamal Foster,Electronics,USB-C Charger,1,24.99,24.99,New
+S-2026-04-30-0024,2026-04-30,S-001,Jamal Foster,Home Goods,Throw Pillow,1,29.99,29.99,Returning
+S-2026-04-30-0025,2026-04-30,S-001,Hannah Kim,Electronics,Bluetooth Speaker,3,79.99,239.97,Returning
+S-2026-04-30-0026,2026-04-30,S-001,Devon Brown,Electronics,Bluetooth Speaker,3,79.99,239.97,Returning
+S-2026-04-30-0027,2026-04-30,S-001,Hannah Kim,Home Goods,LED Desk Lamp,1,44.99,44.99,New
+S-2026-04-30-0028,2026-04-30,S-004,Hannah Kim,Grocery,Dark Chocolate Bar,4,4.99,19.96,Returning
+S-2026-04-30-0029,2026-04-30,S-003,Hannah Kim,Apparel,Running Shoes,2,89.99,179.98,returning
+S-2026-04-30-0030,2026-04-30,S-001,Devon Brown,Electronics,Bluetooth Speaker,4,79.99,319.96,New
+S-2026-04-30-0031,2026-04-30,S-001,  Carla Rodriguez ,Grocery,Olive Oil 500ml,1,18.99,18.99,New
